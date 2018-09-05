@@ -90,7 +90,7 @@
 * 펫이나 장비를 뺐다 끼웠다 하는데 있어서 패널티는없나요?
   - 네 없습니다. 최종 킬수 계산 및 재료 드랍은 부활시점 영웅의 상태로(장비 및 펫) 결정되어집니다.
 * 재료별 드랍율을 알려주세요
-
+![](https://github.com/bada-studio/knight_doc/blob/master/images/droprate.png?raw=true)
 
 
 #### 레벨업
