@@ -17,16 +17,16 @@
 
 ### 2018.9
 - Mobile Launch
-- Pet Expedition Content Open
-- Additional Equipment Content Open
+- Pet Expedition Content
+- Additional Items
 
 ### 2018.10
-- Single-Play Boss Content Open
-- Boss Compensation Equipment Open
+- Single-Play Boss Content
+- Boss Compensation Items
 
 ### 2018.11
-- Multi-Play(4 people) Boss Content Open
-- Additional Boss Content Open
-- 6-level Equipment (Destructive) Open
-  - Failure of reinforcement can destroy reinforcement materials
-- Set Equipment Open
+- Multi-Play(4 people) Boss Content
+- Additional Boss Content
+- 6-level Items(Destructive)
+  - Failure of reinforcement can destroy reinforcement Items
+- Set Items(new category)
