@@ -30,3 +30,6 @@
 - 6-level Items(Destructive)
   - Failure of reinforcement can destroy reinforcement Items
 - Set Items(new category)
+
+
+![](https://github.com/bada-studio/knights_support/blob/master/images/boss.jpg?raw=true)
