@@ -12,3 +12,21 @@
 - 추가 보스 컨텐츠
 - 6강 장비 추가 (파괴 가능)
 - 세트 장비 추가
+
+---
+
+### 2018.9
+- Mobile Launch
+- Pet Expedition Content Open
+- Additional Equipment Content Open
+
+### 2018.10
+- Single-Play Boss Content Open
+- Boss Compensation Equipment Open
+
+### 2018.11
+- Multi-Play(4 people) Boss Content Open
+- Additional Boss Content Open
+- 6-level Equipment (Destructive) Open
+  - Failure of reinforcement can destroy reinforcement materials
+- Set Equipment Open
