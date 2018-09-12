@@ -1,0 +1,108 @@
+# FAQ
+## EOS Resources
+* How much CPU staking should I do?
+  - 3 EOS is sufficient when the chain is free, but occasionally it is less than 100 EOS when it is filled with spam. It is recommended to staking at least 15 EOS.
+* Why is the price of CPU staking going up?
+  - The CPU staking price fluctuates proportionally to the load on the chain network. Sometimes it can be temporarily more expensive because of a stress test or an airdrop.
+* How much NET staking should I do?
+  - 0.1 EOS is sufficient.
+* How much RAM is needed?
+  - EOS Knights does not charge the user for storing the data(RAM usage), but we pay for it.
+* My account ram was full recently, Are you sure you don't use it?
+  - No, we don't. If you play a game that consumes your RAM, such as Monster EOS or coin airdrop, you may run out of RAM.
+
+
+## Game General
+* What do you need to play games?
+  - Requires an EOS account. https://eosknights.io/new/account/ko/
+  - Need a Scatter Wallet. https://get-scatter.com/
+    - Create EOS Scatter Wallet:https://www.youtube.com/watch?time_continue=184&v=3mnOMV6hwwo
+  - 15 EOS CPU staking is recommended for a smooth play.
+  - At the beginning of the game, at least 0.1 EOS must exist in the account for the hero purchase fee(first hero purchase 0.1 EOS, second hero purchase 0.2 EOS, third hero purchase 0.4 EOS).
+* Where can I play the web version?
+  - Playable in chrome browser. https://game.eosknights.io/
+* Is there an official blog where I can hear about games?
+  - Developing Story is being delivered through a developer blog. https://steemit.com/@raindays
+  - News is being delivered through Telegram Channel. https://t.me/eosknightsnewseng
+* Is there an official community channel?
+  - Telegram Channel is in operation. https://t.me/joinchat/IAL3EwvtSVMml_qkYPXbrw
+* Can I play from one PC to multiple accounts at the same time?
+  - Not possible because the scanner does not support multi-login.
+* Can I register one account with another PC (home, company)?
+  Yes, it is.
+* Please recommend a good game review to help with the game.
+  - https://steemit.com/trending/eosknights
+* Is there a mobile version?
+  - Scatter can only be played as a web version now, scatter mobile version is not yet officially open, but we will be opening a mobile (Android) version shortly.
+* Can I check my game items on the block chain?
+  - visualize the EOS Knights blockchain data by blocks.io
+  - https://bloks.io/account/{EOS account name}#name-items
+
+## Play Game
+#### General
+* Where can I use magic water?
+  - Used for item upgrade, hero level-up, and pet gacha(pickout).
+* How do I get a magic water?
+  - Magic water can be obtained as compensation for rebirth or by deleting materials/items. You can also buy it by EOS.
+* Is it good to do rebirth often?
+  - There are advantages and disadvantages. Frequent rebirth can help you get materials faster, but you don't get floor drop bonus, so you're less likely to get good materials.
+  - It will also consume CPU time (resources).
+* Is it normal that a hero wields only a knife and there is nothing I can do?
+  - It's idle game. User action is less, and is a game that collects material and produces item while resurrecting.
+* Is inventory growing more and more expensive?
+  - Yes. It is expandable up to four times and increases to 0.1 / 0.2 / 0.4 / 0.8 EOS.
+* automatic battle support? even if I turn off the game?
+  - Yes. Heroes hunt goblins even when the game is off. We don't record hunting every time. it's calculated at the time of the rebirth and recorded in the blockchain.
+* Does the EOS be consumed by the rebirth?
+  - No.
+* Are there different weapons that can be worn by hero?
+  - Sword can be worn by any hero, and each hero can wear his or her own weapon.
+  - knights: axe, Archer: Bow, mage: Staff
+* Is the order of items to be dropped the same as that of knights, archer and mage?
+  - Yes, that's right
+
+#### Stats
+* I don't know the difference between hp and defense.
+  - Hp is good in the beginning, and damage is dampened by the ratio of defense, and the later the better.
+* What is good about high luck?
+  - High luck results in higher drop rate. That is, if you're lucky, you'll be more likely to get a better material. Click the 'Drop Bonus' message at top of the game screen to find out more about the drop rate.
+
+#### Drop rate
+* Please explain the drape rate in more detail.
+  - For example, if you have the drop rate at 50 percent, you can get 50 percent of the materials when you kill 100 goblins, and each hero picks one of the best of them and makes a rebirth.
+* Is luck sum of three heroes in the drop rate formula?
+  - No. Luck only applies to each hero.
+* What's good about going up to the high floor?
+  - Floor number (monster kill number / 10) and good item drop rate are proportional. In addition, there is an additional drop rate bonus of 0.02% per floor.(1000 floor -> 20% drop rate bonus)
+* What are the minimum number of floor required for each material grade?
+  - Unicorns: more than 40 stories, Legend: 90 stories, Ancient: 160 stories or more
+* Is there any penalty for removing and attaching pets or items?
+  - No. The final kill count calculation and material drop decision are determined by the status of the hero at rebirth time.
+
+#### Level Up
+* Do I get accumulated experience point without level up of a hero or a pet?
+  - Yes, it is.
+* Is base item important when strengthening(level up) item?
+  - Yes. You need good base equipment. It is advantageous to grow good item into the base as the base equipment's stats increases to % as a result of level-up. The number of options also follows the base equipment. This means that options that are not present in the base item are not added further by item level-up.
+* I am curious about the stats increasing rate when items level up.
+  - Each level up adds 20% (2lv) / 40% (3lv) / 80% (4lv) / 160% (5lv) to the base capacity. That is, it's important to have a good base capability of one level item because it's rising at a rate.
+* I wonder the number of items that goes into the level up.
+  - One (2lv), two (3lv), four (4lv), and eight (5lv) are required for each level up. When considering the initial base item, the total number required for a 5 level up items is 16.
+* If I use 2 level equipment as reinforcement material, is it recognized as two items?
+  - Yes. When obtaining a good item, the existing reinforced item can be used as a material. But we have to bear the extra damage of the magic water.
+
+#### Trouble Shooting
+* The error "rule has not been downloaded" is occurred continuously.
+  - If you run a connection test at https://rpc.eosys.io/v1/chain/get_info and you don't have access, it's likely to be a firewall issue. Check your network environment.
+* I try to adopt a pet, but it does not work and keep loading. What should I do?
+  - Make sure that the scatter authentication window is not hidden from the screen.
+  - If you don't see a scanner window, please refresh the game screen.
+* 'there is insufficient CPU resources' error.
+  - Please do more CPU stockings or wait for CPU resources to be reclaimed before playing.
+  - For those of you with low CPU staking, it's also a good idea not to have rebirth very often.
+* I made an item, but I can't see it.
+  - refresh game screen.
+  - Sometimes a blockchain is overwritten with a longer blockchain, and the production transaction can be cancelled, but the material is still there when refresh game.
+* I double-clicked the item on sale and it disappeared.
+  - Occurs when sales are complete but UI renewal is not successful. Please pull and refresh page.
+  - 'Menu - Sales' shows the latest five sales records.
