@@ -1,5 +1,5 @@
 # FAQ
-- [[EOS_Resources|#EOS_Resources]]
+- [EOS_Resources](#EOS_Resources)
 - [Game_General](#Game_General)
 - [Play_Game](#Play_Game)
     + [General](#General)
