@@ -9,7 +9,7 @@
   - 0.1 EOS is sufficient.
 * How much RAM is needed?
   - EOS Knights does not charge the user for storing the data(RAM usage), but we pay for it.
-* My account ram was full recently, Are you sure you don't use it?
+* My account ram was full recently, are you sure you don't use it?
   - No, we don't. If you play a game that consumes your RAM, such as Monster EOS or coin airdrop, you may run out of RAM.
 
 
