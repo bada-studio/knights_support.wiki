@@ -79,6 +79,9 @@
   - Unicorns: more than 40 stories, Legend: 90 stories, Ancient: 160 stories or more
 * Is there any penalty for removing and attaching pets or items?
   - No. The final kill count calculation and material drop decision are determined by the status of the hero at rebirth time.
+* drop rate table for the materials.
+  - ![](https://github.com/bada-studio/knight_doc/blob/master/images/droprate.png?raw=true)
+
 
 #### Level_Up
 * Do I get accumulated experience point without level up of a hero or a pet?
