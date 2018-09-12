@@ -1,5 +1,5 @@
 # FAQ
-- [EOS Resources](#EOS_Resources)
+- [EOS_Resources](#EOS_Resources)
 - [Game General](#Game_General)
 - [Play Game](#Play_Game)
     + [General](#General)
@@ -7,6 +7,7 @@
     + [Drop rate](#Drop_Rate)
     + [Level Up](#Level_Up)
 - [Trouble Shooting](#Trouble_Shooting)
+
 ## EOS_Resources
 * How much CPU staking should I do?
   - 3 EOS is sufficient when the chain is free, but occasionally it is less than 100 EOS when it is filled with spam. It is recommended to staking at least 15 EOS.
