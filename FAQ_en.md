@@ -1,13 +1,13 @@
 # FAQ
-- [EOS Resources](#EOS Resources)
-- [Game General](#Game General)
-- [Play Game](#Play Game)
+- [EOS Resources](#EOS_Resources)
+- [Game General](#Game_General)
+- [Play Game](#Play_Game)
     + [General](#General)
     + [Stats](#Stats)
-    + [Drop rate](#Drop rate)
-    + [Level Up](#Level Up)
-- [Trouble Shooting](#Trouble Shooting)
-## EOS Resources
+    + [Drop rate](#Drop_Rate)
+    + [Level Up](#Level_Up)
+- [Trouble Shooting](#Trouble_Shooting)
+## EOS_Resources
 * How much CPU staking should I do?
   - 3 EOS is sufficient when the chain is free, but occasionally it is less than 100 EOS when it is filled with spam. It is recommended to staking at least 15 EOS.
 * Why is the price of CPU staking going up?
@@ -20,7 +20,7 @@
   - No, we don't. If you play a game that consumes your RAM, such as Monster EOS or coin airdrop, you may run out of RAM.
 
 
-## Game General
+## Game_General
 * What do you need to play games?
   - Requires an EOS account. https://eosknights.io/new/account/ko/
   - Need a Scatter Wallet. https://get-scatter.com/
@@ -46,7 +46,7 @@
   - visualize the EOS Knights blockchain data by blocks.io
   - https://bloks.io/account/{EOS account name}#name-items
 
-## Play Game
+## Play_Game
 #### General
 * Where can I use magic water?
   - Used for item upgrade, hero level-up, and pet gacha(pickout).
@@ -75,7 +75,7 @@
 * What is good about high luck?
   - High luck results in higher drop rate. That is, if you're lucky, you'll be more likely to get a better material. Click the 'Drop Bonus' message at top of the game screen to find out more about the drop rate.
 
-#### Drop rate
+#### Drop_Rate
 * Please explain the drape rate in more detail.
   - For example, if you have the drop rate at 50 percent, you can get 50 percent of the materials when you kill 100 goblins, and each hero picks one of the best of them and makes a rebirth.
 * Is luck sum of three heroes in the drop rate formula?
@@ -87,7 +87,7 @@
 * Is there any penalty for removing and attaching pets or items?
   - No. The final kill count calculation and material drop decision are determined by the status of the hero at rebirth time.
 
-#### Level Up
+#### Level_Up
 * Do I get accumulated experience point without level up of a hero or a pet?
   - Yes, it is.
 * Is base item important when strengthening(level up) item?
@@ -99,7 +99,7 @@
 * If I use 2 level equipment as reinforcement material, is it recognized as two items?
   - Yes. When obtaining a good item, the existing reinforced item can be used as a material. But we have to bear the extra damage of the magic water.
 
-#### Trouble Shooting
+#### Trouble_Shooting
 * The error "rule has not been downloaded" is occurred continuously.
   - If you run a connection test at https://rpc.eosys.io/v1/chain/get_info and you don't have access, it's likely to be a firewall issue. Check your network environment.
 * I try to adopt a pet, but it does not work and keep loading. What should I do?
