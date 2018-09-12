@@ -1,12 +1,12 @@
 # FAQ
 - [EOS_Resources](#EOS_Resources)
-- [Game General](#Game_General)
-- [Play Game](#Play_Game)
+- [Game_General](#Game_General)
+- [Play_Game](#Play_Game)
     + [General](#General)
     + [Stats](#Stats)
-    + [Drop rate](#Drop_Rate)
-    + [Level Up](#Level_Up)
-- [Trouble Shooting](#Trouble_Shooting)
+    + [Drop_Rate](#Drop_Rate)
+    + [Level_Up](#Level_Up)
+- [Trouble_Shooting](#Trouble_Shooting)
 
 ## EOS_Resources
 * How much CPU staking should I do?
