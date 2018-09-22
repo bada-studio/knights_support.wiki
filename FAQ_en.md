@@ -120,22 +120,23 @@
   - 7번: Luminous Evening Primrose, Mithryl, Pterosaur Claw, Pterosaur Leather, Peridot
   - 10번: The Giant's Blood, Bloodium, Pterosaur Claw, Ancient Dragon's Leather, Lapis Lazuli
 
-* 1100개의 재료를 얻었을때 4번 레어가 있을 확률은?
-  - 1개를 받았을때 4번일 확률(p): 0.008211901543
-  - 4번이 아닐 확율 = 1-p
-  - 1100번 연속 4번이 아닐 확율: (1-p)^1100
-  - 한번이라도 4번을 받았을 확율: 1-(1-p)^1100 = 99.988%
-* 1100개의 재료를 얻었을때 7번 유니크가 있을 확률은?
-  - 1개를 받았을때 7번일 확률(p): 0.0001283109616
-  - 4번이 아닐 확율 = 1-p
-  - 1100번 연속 4번이 아닐 확율: (1-p)^1100
-  - 한번이라도 4번을 받았을 확율: 1-(1-p)^1100 = 13.164%
-* 1100개의 재료를 얻었을때 10번 레전드가 있을 확률은?
-  - 1개를 받았을때 10번일 확률(p): 0.000008019435101
-  - 4번이 아닐 확율 = 1-p
-  - 1100번 연속 4번이 아닐 확율: (1-p)^1100
-  - 한번이라도 4번을 받았을 확율: 1-(1-p)^1100 = 0.878%
+* Probability that there will be 4th rare material among 1,100 materials?
+  - probability, 4th (p): 0.008211901543
+  - probability, not 4th = 1-p
+  - probability, not 4th, 1,100 times consecutive: (1-p)^1100
+  - probability, 4th, more than once: 1-(1-p)^1100 = 99.988%
 
+* Probability that there will be 7th unique material among 1,100 materials?
+  - probability, 4th (p): 0.0001283109616
+  - probability, not 4th = 1-p
+  - probability, not 4th, 1,100 times consecutive: (1-p)^1100
+  - probability, 4th, more than once: 1-(1-p)^1100 = 13.164%
+
+* Probability that there will be 10th legendary material among 1,100 materials?
+  - probability, 4th (p): 0.000008019435101
+  - probability, not 4th = 1-p
+  - probability, not 4th, 1,100 times consecutive: (1-p)^1100
+  - probability, 4th, more than once: 1-(1-p)^1100 = 0.878%
 
 * Is luck sum of three heroes in the drop rate formula?
   - No. Luck only applies to each hero.
