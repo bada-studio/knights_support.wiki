@@ -68,9 +68,75 @@
 * What is good about high luck?
   - High luck results in higher drop rate. That is, if you're lucky, you'll be more likely to get a better material. Click the 'Drop Bonus' message at top of the game screen to find out more about the drop rate.
 
-#### Drop_Rate
+#### Drop Rate
 * Please explain the drape rate in more detail.
-  - For example, if you have the drop rate at 50 percent, you can get 50 percent of the materials when you kill 100 goblins, and each hero picks one of the best of them and makes a rebirth.
+  - When the goblins die, not everyone drops the material.
+  - It is the probability of material dropping per each kill.
+  - If the drop rate is 30%, 30 materials will be dropped when you kill 100 goblins.
+  - When you rebirth, you will acquire the best material among the dropped materials.
+
+* How is the drop rate calculated?
+  - Total drop rate is the sum of the values below.
+  - Stage drop rate
+  - Stage drop rate * luck / (luck + 777)
+  - Floor bonus (0.02% per floor)
+
+* Stage drop rate
+
+| stage | drop rate |
+|---|----|
+| Green field | 22% |
+| Rocky hill | 23% |
+| Shining Valley | 24% |
+| Cursed desert | 28% |
+| Red Lake | 29% |
+| Pindos Rock | 30% |
+| Dark Forest | 33% |
+| Pig Beach | 34% |
+| Bora Volcano | 35% |
+
+* Luck
+  - You have the chance to additional drop rate with luck stat.
+  - formula: stage drop rate * luck / (luck + 777)
+  - eg) Pindos Rock, luck 777: 30 * 777 (777 + 777) = 15
+  - additional drop rate is 15%
+
+* Floor bonus
+  - There is a 2% additional drop rate when reaching the 100th floor.
+
+* Example
+  - 500F, Pindos Rock, Luck 777, Archer, 2,000 kill
+  - Stage drop rate: 30%
+  - Luck bonus: 30 * 777 (777 + 777) = 15%
+  - Floor bonus: 10%
+  - Total drop rate: 55%
+  - Total drop materials: 2000 * 0.55 = 1,100
+  - When you rebirth, you will acquire the best material among the 1,100 dropped materials.
+
+* Drop rate per each material
+![](https://github.com/bada-studio/knight_doc/blob/master/images/droprate.png?raw=true)
+  - 0번: 나무, 청동, 들소의 뼈, 순면, 사파이어, 
+  - 4번: 상급 제련석, 황철석, 들소의 뿔, 사슬 원단, 오팔
+  - 7번: 야광 달맞이꽃, 미스릴, 익룡의 발톱, 익룡의 가죽, 페리도트
+  - 10번: 거신의 피, 블러디늄, 스켈레톤킹 헤드, 고대용의 가죽, 청금석
+
+* 1100개의 재료를 얻었을때 4번 레어가 있을 확률은?
+  - 1개를 받았을때 4번일 확률(p): 0.008211901543
+  - 4번이 아닐 확율 = 1-p
+  - 1100번 연속 4번이 아닐 확율: (1-p)^1100
+  - 한번이라도 4번을 받았을 확율: 1-(1-p)^1100 = 99.988%
+* 1100개의 재료를 얻었을때 7번 유니크가 있을 확률은?
+  - 1개를 받았을때 7번일 확률(p): 0.0001283109616
+  - 4번이 아닐 확율 = 1-p
+  - 1100번 연속 4번이 아닐 확율: (1-p)^1100
+  - 한번이라도 4번을 받았을 확율: 1-(1-p)^1100 = 13.164%
+* 1100개의 재료를 얻었을때 10번 레전드가 있을 확률은?
+  - 1개를 받았을때 10번일 확률(p): 0.000008019435101
+  - 4번이 아닐 확율 = 1-p
+  - 1100번 연속 4번이 아닐 확율: (1-p)^1100
+  - 한번이라도 4번을 받았을 확율: 1-(1-p)^1100 = 0.878%
+
+
 * Is luck sum of three heroes in the drop rate formula?
   - No. Luck only applies to each hero.
 * What's good about going up to the high floor?
@@ -79,8 +145,6 @@
   - Unicorns: more than 40 stories, Legend: 90 stories, Ancient: 160 stories or more
 * Is there any penalty for removing and attaching pets or items?
   - No. The final kill count calculation and material drop decision are determined by the status of the hero at rebirth time.
-* drop rate table for the materials.
-  - ![](https://github.com/bada-studio/knight_doc/blob/master/images/droprate.png?raw=true)
 
 
 #### Level_Up
