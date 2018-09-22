@@ -115,10 +115,10 @@
 
 * Drop rate per each material
 ![](https://github.com/bada-studio/knight_doc/blob/master/images/droprate.png?raw=true)
-  - 0번: Wood, Bronze, Bison Bone, Cotton, Sapphire
-  - 4번: Superior Smelting Stone, Pyrites, Bison Horn, Chain Fabric, Opal
-  - 7번: Luminous Evening Primrose, Mithryl, Pterosaur Claw, Pterosaur Leather, Peridot
-  - 10번: The Giant's Blood, Bloodium, Pterosaur Claw, Ancient Dragon's Leather, Lapis Lazuli
+  - 0: Wood, Bronze, Bison Bone, Cotton, Sapphire
+  - 4: Superior Smelting Stone, Pyrites, Bison Horn, Chain Fabric, Opal
+  - 7: Luminous Evening Primrose, Mithryl, Pterosaur Claw, Pterosaur Leather, Peridot
+  - 10: The Giant's Blood, Bloodium, Pterosaur Claw, Ancient Dragon's Leather, Lapis Lazuli
 
 * Probability that there will be 4th rare material among 1,100 materials?
   - probability, 4th (p): 0.008211901543
