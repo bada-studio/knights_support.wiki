@@ -115,10 +115,10 @@
 
 * Drop rate per each material
 ![](https://github.com/bada-studio/knight_doc/blob/master/images/droprate.png?raw=true)
-  - 0번: 나무, 청동, 들소의 뼈, 순면, 사파이어, 
-  - 4번: 상급 제련석, 황철석, 들소의 뿔, 사슬 원단, 오팔
-  - 7번: 야광 달맞이꽃, 미스릴, 익룡의 발톱, 익룡의 가죽, 페리도트
-  - 10번: 거신의 피, 블러디늄, 스켈레톤킹 헤드, 고대용의 가죽, 청금석
+  - 0번: Wood, Bronze, Bison Bone, Cotton, Sapphire
+  - 4번: Superior Smelting Stone, Pyrites, Bison Horn, Chain Fabric, Opal
+  - 7번: Luminous Evening Primrose, Mithryl, Pterosaur Claw, Pterosaur Leather, Peridot
+  - 10번: The Giant's Blood, Bloodium, Pterosaur Claw, Ancient Dragon's Leather, Lapis Lazuli
 
 * 1100개의 재료를 얻었을때 4번 레어가 있을 확률은?
   - 1개를 받았을때 4번일 확률(p): 0.008211901543
