@@ -127,16 +127,16 @@
   - probability, 4th, more than once: 1-(1-p)^1100 = 99.988%
 
 * Probability that there will be 7th unique material among 1,100 materials?
-  - probability, 4th (p): 0.0001283109616
-  - probability, not 4th = 1-p
-  - probability, not 4th, 1,100 times consecutive: (1-p)^1100
-  - probability, 4th, more than once: 1-(1-p)^1100 = 13.164%
+  - probability, 7th (p): 0.0001283109616
+  - probability, not 7th = 1-p
+  - probability, not 7th, 1,100 times consecutive: (1-p)^1100
+  - probability, 7th, more than once: 1-(1-p)^1100 = 13.164%
 
 * Probability that there will be 10th legendary material among 1,100 materials?
-  - probability, 4th (p): 0.000008019435101
-  - probability, not 4th = 1-p
-  - probability, not 4th, 1,100 times consecutive: (1-p)^1100
-  - probability, 4th, more than once: 1-(1-p)^1100 = 0.878%
+  - probability, 10th (p): 0.000008019435101
+  - probability, not 10th = 1-p
+  - probability, not 10th, 1,100 times consecutive: (1-p)^1100
+  - probability, 10th, more than once: 1-(1-p)^1100 = 0.878%
 
 * Is luck sum of three heroes in the drop rate formula?
   - No. Luck only applies to each hero.
