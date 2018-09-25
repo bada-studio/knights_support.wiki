@@ -159,7 +159,7 @@
   - 기본 능력치와 추가 능력치의 합으로 계산됩니다. 
   - 스탯1의 기본 스텟은 점수에서 빠집니다.
 ```
-  stat1 = item.stat1 - rule.stat1;
+  stat1 = item.stat1 - rule.stat1
   stat2 = item.stat2
   stat3 = item.stat3
 
