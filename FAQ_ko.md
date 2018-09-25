@@ -123,6 +123,9 @@
   - 전체 드랍재료: 2000 * 0.55 = 1100개
   - 1100개의 드랍 재료중 가장 좋은 재료를 가지고 부활한다.
 
+* 펫 원정대 재료 드랍율을 알려주세요.
+![](https://github.com/bada-studio/knight_doc/blob/master/images/PetExpDropRates.png?raw=true)
+
 * 재료별 드랍율을 알려주세요
 ![](https://github.com/bada-studio/knight_doc/blob/master/images/droprate.png?raw=true)
   - 0번: 나무, 청동, 들소의 뼈, 순면, 사파이어, 
