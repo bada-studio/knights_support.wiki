@@ -114,7 +114,7 @@
   - When you rebirth, you will acquire the best material among the 1,100 dropped materials.
 
 * Drop rate for Pet Expedition
-![](https://github.com/bada-studio/knight_doc/blob/master/images/PetExpDropRates.png?raw=true)
+![](https://github.com/bada-studio/knight_doc/blob/master/images/PetExpDropRate.png?raw=true)
 
 * Drop rate per each material
 ![](https://github.com/bada-studio/knight_doc/blob/master/images/droprate.png?raw=true)
