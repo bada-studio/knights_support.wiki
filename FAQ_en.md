@@ -153,15 +153,15 @@
   - It is calculated as the sum of basic stat and additional stats.
   - The default value of the stat 1 will be deducted from the score.
 ```
-  stat1 = item.stat1 - rule.stat1;
-  stat2 = item.stat2;
-  stat3 = item.stat3;
+  stat1 = item.stat1 - rule.stat1
+  stat2 = item.stat2
+  stat3 = item.stat3
 
   stat1Max = rule.stat1RandRange * 2
   stat2Max = rule.stat2 + rule.stat2RandRange
   stat3Max = rule.stat3 + rule.stat3RandRange
 
-  score = (stat1 + stat2 + stat3) / (stat1Max + stat2Max + stat3Max) * 100;
+  score = (stat1 + stat2 + stat3) / (stat1Max + stat2Max + stat3Max) * 100
 ```
 
 
