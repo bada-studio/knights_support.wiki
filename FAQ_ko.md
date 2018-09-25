@@ -155,6 +155,20 @@
   - 유니크: 40층 이상, 레전드: 90층 이상, 고대: 160층 이상
 * 펫이나 장비를 뺐다 끼웠다 하는데 있어서 패널티는없나요?
   - 네 없습니다. 최종 킬수 계산 및 재료 드랍은 부활시점 영웅의 상태로(장비 및 펫) 결정되어집니다.
+* 장비 점수가 어떻게 계산되는지 알려주세요.
+  - 기본 능력치와 추가 능력치의 합으로 계산됩니다. 
+  - 스탯1의 기본 스텟은 점수에서 빠집니다.
+```
+  stat1 = item.stat1 - rule.stat1;
+  stat2 = item.stat2;
+  stat3 = item.stat3;
+
+  stat1Max = rule.stat1RandRange * 2
+  stat2Max = rule.stat2 + rule.stat2RandRange
+  stat3Max = rule.stat3 + rule.stat3RandRange
+
+  score = (stat1 + stat2 + stat3) / (stat1Max + stat2Max + stat3Max) * 100;
+```
 
 #### 레벨업
 * 영웅이나 펫 렙벨업을 하지 않아도 경험치는 쌓이나요?
