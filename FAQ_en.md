@@ -116,6 +116,18 @@
 | 7,000 | 4,200 | 5,460 | 6,300 |
 | 10,000 | 6,000 | 7,800 | 9,000 |
 
+* When there are three heroes, please let me know the expected value of acquiring each hero's unique, legend, and ancient material based on the number of floors during the resurrection.
+ - Assuming that each hero's luck is 100.
+
+  | floor | unique | legend | ancient |
+  |---|----|---|----|
+  | 200 | 4.15% | 0.26% | 0.0165% |
+  | 300 | 6.2%  | 0.4% | 0.0250% |
+  | 1000 | 25.6% | 1.8% | 0.12% |
+  | 2000 | 53.7% | 4.7% | 0.3% |
+  | 3000 | 72.3% | 7.7% | 0.5% |
+  | 6000 | 92.3% | 14.8% | 1% |
+
 * Luck
   - You have the chance to additional drop rate with luck stat.
   - formula: stage drop rate * luck / (luck + 777)
