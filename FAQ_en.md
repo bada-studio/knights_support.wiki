@@ -117,7 +117,7 @@
 | 10,000 | 6,000 | 7,800 | 9,000 |
 
 * When there are three heroes, please let me know the expected value of acquiring each hero's unique, legend, and ancient material based on the number of floors during the resurrection.
- - Assuming that each hero's luck is 100.
+  - Assuming that each hero's luck is 100.
 
   | floor | unique | legend | ancient |
   |---|----|---|----|
