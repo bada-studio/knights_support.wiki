@@ -95,6 +95,27 @@
 | Pig Beach | 34% |
 | Bora Volcano | 35% |
 
+* Magic water acquisition by floor
+
+| floor | magic water | with luck 300 | with luck 500 |
+|---|----|---|----|
+| 1 | 1 | 1 | 2 |
+| 10 | 3 | 3 | 4 |
+| 20 | 4 | 5 | 6 |
+| 30 | 6 | 8 | 10 |
+| 50 | 11 | 14 | 17 |
+| 70 | 16 | 21 | 24 |
+| 100 | 24 | 31 | 36 |
+| 200 | 56 | 73 | 84 |
+| 300 | 96 | 125 | 144 |
+| 500 | 200 | 260 | 300 |
+| 700 | 336 | 437 | 504 |
+| 1,000 | 600 | 780 | 900 |
+| 3,000 | 1,800 | 2,340 | 2,700 |
+| 5,000 | 3,000 | 3,900 | 4,500 |
+| 7,000 | 4,200 | 5,460 | 6,300 |
+| 10,000 | 6,000 | 7,800 | 9,000 |
+
 * Luck
   - You have the chance to additional drop rate with luck stat.
   - formula: stage drop rate * luck / (luck + 777)
