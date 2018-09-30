@@ -106,6 +106,7 @@
 | Bora Volcano | 35% |
 
 * 층별 매직워터 드랍양
+
 | floor | magic water | with luck 300 | with luck 500 |
 |---|----|---|----|
 | 1 | 1 | 1 | 2 |
