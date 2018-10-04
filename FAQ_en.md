@@ -69,6 +69,14 @@
   - Used for item upgrade, hero level-up, and pet gacha(pickout).
 * How do I get a magic water?
   - Magic water can be obtained as compensation for rebirth or by deleting materials/items. You can also buy it by EOS.
+* What is the Magic Water Drop Bonus?
+  - In proportion to kills, one magic water is given per 50 kills of each hero. There are luck and high floors bonuses.
+     - luck bonus (10% increase per 100 luck) ex) 1500 luck -> 150% +
+     - high floors bonus (0.2% increase per floor)
+        - Less than 100 floors: 50 Kill 1 Magic Water
+        - Over 100 floors: 50 kills 1.2 Magic Water (20% bonus)
+        - Over 500 floors: 50 kills 2 Magic Water (100% bonus)
+        - Over 1000 floors: 50 Kill 3 Magic Water (200% bonus)
 
 * Magic water acquisition by floor
 
