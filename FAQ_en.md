@@ -41,10 +41,6 @@
 
 ## Play_Game
 #### General
-* Where can I use magic water?
-  - Used for item upgrade, hero level-up, and pet gacha(pickout).
-* How do I get a magic water?
-  - Magic water can be obtained as compensation for rebirth or by deleting materials/items. You can also buy it by EOS.
 * Is it good to do rebirth often?
   - There are advantages and disadvantages. Frequent rebirth can help you get materials faster, but you don't get floor drop bonus, so you're less likely to get good materials.
   - It will also consume CPU time (resources).
@@ -68,6 +64,34 @@
 * What is good about high luck?
   - High luck results in higher drop rate. That is, if you're lucky, you'll be more likely to get a better material. Click the 'Drop Bonus' message at top of the game screen to find out more about the drop rate.
 
+#### Magic Water
+* Where can I use magic water?
+  - Used for item upgrade, hero level-up, and pet gacha(pickout).
+* How do I get a magic water?
+  - Magic water can be obtained as compensation for rebirth or by deleting materials/items. You can also buy it by EOS.
+
+* Magic water acquisition by floor
+
+  | floor | magic water | with luck 300 | with luck 500 |
+  |---|----|---|----|
+  | 1 | 1 | 1 | 2 |
+  | 10 | 3 | 3 | 4 |
+  | 20 | 4 | 5 | 6 |
+  | 30 | 6 | 8 | 10 |
+  | 50 | 11 | 14 | 17 |
+  | 70 | 16 | 21 | 24 |
+  | 100 | 24 | 31 | 36 |
+  | 200 | 56 | 73 | 84 |
+  | 300 | 96 | 125 | 144 |
+  | 500 | 200 | 260 | 300 |
+  | 700 | 336 | 437 | 504 |
+  | 1,000 | 600 | 780 | 900 |
+  | 3,000 | 1,800 | 2,340 | 2,700 |
+  | 5,000 | 3,000 | 3,900 | 4,500 |
+  | 7,000 | 4,200 | 5,460 | 6,300 |
+  | 10,000 | 6,000 | 7,800 | 9,000 |
+
+
 #### Drop Rate
 * Please explain the drape rate in more detail.
   - When the goblins die, not everyone drops the material.
@@ -83,38 +107,17 @@
 
 * Stage drop rate
 
-| stage | drop rate |
-|---|----|
-| Green field | 22% |
-| Rocky hill | 23% |
-| Shining Valley | 24% |
-| Cursed desert | 28% |
-| Red Lake | 29% |
-| Pindos Rock | 30% |
-| Dark Forest | 33% |
-| Pig Beach | 34% |
-| Bora Volcano | 35% |
-
-* Magic water acquisition by floor
-
-| floor | magic water | with luck 300 | with luck 500 |
-|---|----|---|----|
-| 1 | 1 | 1 | 2 |
-| 10 | 3 | 3 | 4 |
-| 20 | 4 | 5 | 6 |
-| 30 | 6 | 8 | 10 |
-| 50 | 11 | 14 | 17 |
-| 70 | 16 | 21 | 24 |
-| 100 | 24 | 31 | 36 |
-| 200 | 56 | 73 | 84 |
-| 300 | 96 | 125 | 144 |
-| 500 | 200 | 260 | 300 |
-| 700 | 336 | 437 | 504 |
-| 1,000 | 600 | 780 | 900 |
-| 3,000 | 1,800 | 2,340 | 2,700 |
-| 5,000 | 3,000 | 3,900 | 4,500 |
-| 7,000 | 4,200 | 5,460 | 6,300 |
-| 10,000 | 6,000 | 7,800 | 9,000 |
+  | stage | drop rate |
+  |---|----|
+  | Green field | 22% |
+  | Rocky hill | 23% |
+  | Shining Valley | 24% |
+  | Cursed desert | 28% |
+  | Red Lake | 29% |
+  | Pindos Rock | 30% |
+  | Dark Forest | 33% |
+  | Pig Beach | 34% |
+  | Bora Volcano | 35% |
 
 * When there are three heroes, please let me know the expected value of acquiring each hero's unique, legend, and ancient material based on the number of floors during the resurrection.
   - Assuming that each hero's luck is 100.
