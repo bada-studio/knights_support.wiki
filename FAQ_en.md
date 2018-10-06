@@ -171,26 +171,26 @@
   - probability, 4th (p): 0.008211901543
   - probability, not 4th = 1-p
   - probability, not 4th, 1,100 times consecutive: (1-p)^1100
-  - probability, 4th, more than once: 1-(1-p)^1100 = 99.988%
+  - probability, 4th, at least once: 1-(1-p)^1100 = 99.988%
 
 * Probability that there will be 7th unique material among 1,100 materials?
   - probability, 7th (p): 0.0001283109616
   - probability, not 7th = 1-p
   - probability, not 7th, 1,100 times consecutive: (1-p)^1100
-  - probability, 7th, more than once: 1-(1-p)^1100 = 13.164%
+  - probability, 7th, at least once: 1-(1-p)^1100 = 13.164%
 
 * Probability that there will be 10th legendary material among 1,100 materials?
   - probability, 10th (p): 0.000008019435101
   - probability, not 10th = 1-p
   - probability, not 10th, 1,100 times consecutive: (1-p)^1100
-  - probability, 10th, more than once: 1-(1-p)^1100 = 0.878%
+  - probability, 10th, at least once: 1-(1-p)^1100 = 0.878%
 
 * Is luck sum of three heroes in the drop rate formula?
   - No. Luck only applies to each hero.
 * What's good about going up to the high floor?
   - Floor number (monster kill number / 10) and good item drop rate are proportional. In addition, there is an additional drop rate bonus of 0.02% per floor.(1000 floor -> 20% drop rate bonus)
 * What are the minimum number of floor required for each material grade?
-  - Unicorns: more than 40 stories, Legend: 90 stories, Ancient: 160 stories or more
+  - Unicorns: from 100 floors, Legend: from 200 floors, Ancient: from 500 floors
 * Is there any penalty for removing and attaching pets or items?
   - No. The final kill count calculation and material drop decision are determined by the status of the hero at rebirth time.
 * Please tell us how your item score is calculated.
