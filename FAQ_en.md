@@ -197,7 +197,7 @@
   - It is calculated as the sum of basic stat and additional stats.
   - The default value of the stat 1 will be deducted from the score.
 ```
-  stat1 = item.stat1 - rule.stat1
+  stat1 = item.stat1 - (rule.stat1 - rule.stat1RandRange)
   stat2 = item.stat2
   stat3 = item.stat3
 
