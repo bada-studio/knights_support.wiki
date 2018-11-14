@@ -11,7 +11,7 @@
 
 ### 2018.11
 - 세트 장비 및 일반 장비 추가
-- 싱글 플레이 보스전 컨텐츠 추가(영웅 스킬 사용 가능)
+- 싱글 플레이 보스전 컨텐츠 추가(영웅 스킬 추가)
 - 보스 보상 장비 추가
 
 ### 2018.12
@@ -34,7 +34,7 @@
 
 ### 2018.11
 - Additional Set Items, Normal Items
-- Single-Play Boss Content
+- Single-Play Boss Content(with Heroes Skill)
 - Boss Compensation Items
 
 ### 2018.12
