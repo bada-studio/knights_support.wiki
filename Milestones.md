@@ -41,5 +41,3 @@
 - 6-level Items(Destructive)
   - Failure of reinforcement can destroy reinforcement Items
 
-
-![](https://github.com/bada-studio/knights_support/blob/master/images/boss.jpg?raw=true)
