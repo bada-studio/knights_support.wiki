@@ -1,4 +1,4 @@
-### 2018.9
+### 2018.09
 - 모바일(안드로이드) 출시 
 - 펫원정대 출시
 - 추가 장비 컨텐츠
@@ -11,10 +11,12 @@
 
 ### 2018.11
 - 세트 장비 및 일반 장비 추가
+
+### 2018.12
 - 싱글 플레이 보스전 컨텐츠 추가(영웅 스킬 추가)
 - 보스 보상 장비 추가
 
-### 2018.12
+### 2019.01
 - 추가 보스 컨텐츠
 - 6강 장비 추가 (파괴 가능)
 
@@ -33,11 +35,12 @@
 
 ### 2018.11
 - Additional Set Items, Normal Items
+
+### 2018.12
 - Single-Play Boss Content(with Heroes Skill)
 - Boss Compensation Items
 
-### 2018.12
+### 2019.01
 - Additional Boss Content
 - 6-level Items(Destructive)
   - Failure of reinforcement can destroy reinforcement Items
-
