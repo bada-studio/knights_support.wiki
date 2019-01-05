@@ -76,7 +76,7 @@ Below roadmap could be modified / deleted / added during the development.
 - [ ] New content: Magic Water Station (Could be changed)
 
 ### 2019.05
-- [ ] Magic Water Station and looting / defense systems (Simplied CoC) (Could be changed)
+- [ ] Magic Water Station looting / defense systems (Simplied CoC) (Could be changed)
 
 ### 2019.07
 - [ ] Clan vs Clan (Could be changed)
