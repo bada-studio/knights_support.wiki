@@ -31,7 +31,7 @@
 - [ ] 클랜 시스템 / 클랜 보스 팀전 
 
 ### 2019.04
-- [ ] 매직워터 제작소 (변경될 수 있습니다.)
+- [ ] 신규 컨텐츠 (후보: 매직워터 제작소, 변경될 수 있습니다.)
 
 ### 2019.05
 - [ ] 매직워터 제작소 약탈 / 방어 시스템 (간소화된 CoC) (변경될 수 있습니다.)
@@ -73,7 +73,7 @@ Below roadmap could be modified / deleted / added during the development.
 - [ ] Clan system / Clan boss (team fight)
 
 ### 2019.04
-- [ ] Magic Water Station (Could be changed)
+- [ ] New content: Magic Water Station (Could be changed)
 
 ### 2019.05
 - [ ] Magic Water Station and looting / defense systems (Simplied CoC) (Could be changed)
