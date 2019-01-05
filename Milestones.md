@@ -28,15 +28,15 @@
 - [ ] 안내 시스템 (높은 등급의 아이템 제작 성공 / 좋은 재료 드랍 등 방송)
 
 ### 2019.03
-- [ ] 매직워터 제작소와 약탈 / 방어 시스템 (간소화된 CoC)
+- [ ] 매직워터 제작소
 
 ### 2019.04
-- [ ] 클랜 시스템 
+- [ ] 매직워터 제작소 약탈 / 방어 시스템 (간소화된 CoC)
 
 ### 2019.05
-- [ ] 클랜 보스 팀전
+- [ ] 클랜 시스템 / 클랜 보스 팀전
 
-### 2019.06
+### 2019.07
 - [ ] 클랜전
 
 ---
@@ -70,13 +70,13 @@ Below roadmap could be modified / deleted / added during the development.
 - [ ] Broadcast system (6th item level up success / got a good material)
 
 ### 2019.03
-- [ ] Magic Water Station and looting / defense systems (Simplied CoC)
+- [ ] Magic Water Station
 
 ### 2019.04
-- [ ] Clan system 
+- [ ] Magic Water Station and looting / defense systems (Simplied CoC)
 
 ### 2019.05
-- [ ] Clan boss (team fight)
+- [ ] Clan system / Clan boss (team fight)
 
-### 2019.06
+### 2019.07
 - [ ] Clan vs Clan
