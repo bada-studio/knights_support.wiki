@@ -1,3 +1,5 @@
+아래 로드맵은 개발과 운영중에 따라 스케줄이 수정/삭제/추가 될 수 있습니다.
+
 ### 2018.09
 - [x] 모바일(안드로이드) 출시 
 - [x] 펫원정대 출시
@@ -25,7 +27,7 @@
 - [ ] 캐릭터 스킨
 
 ### 2019.03
-- [ ] 마을 컨텐츠 / 약탈 시스템
+- [ ] 매직워터 제작소와 약탈 / 방어 시스템
 
 ### 2019.04
 - [ ] 클랜 시스템 
@@ -37,26 +39,42 @@
 - [ ] 클랜전
 
 ---
+Below roadmap could be modified / deleted / added during the development.
 
 ### 2018.9
-- Mobile(Android) Launch
-- Pet Expedition Content
-- Additional Items
+- [x] Mobile(Android) Launch
+- [x] Pet Expedition Content
+- [x] Additional Items
 
 ### 2018.10
-- Set Items(new category)
-- Mobile(iOS) Launch
-- Item Craft Event Launch
-- 10,000th Floor Event(total reward 400 EOS)
+- [x] Set Items(new category)
+- [x] Mobile(iOS) Launch
+- [x] Item Craft Event Launch
+- [x] 10,000th Floor Event(total reward 400 EOS)
 
 ### 2018.11
-- Additional Set Items, Normal Items
+- [x] Additional Set Items, Normal Items
+- [x] 6-level Items(Destructive)
 
 ### 2018.12
-- Single-Play Boss Content(with Heroes Skill)
-- Boss Compensation Items
+- [x] Single-Play Boss Content(with Heroes Skill)
+- [x] Boss Compensation Items
 
 ### 2019.01
-- Additional Boss Content
-- 6-level Items(Destructive)
-  - Failure of reinforcement can destroy reinforcement Items
+- [ ] Free EOS account creation
+- [ ] Weekly boss dungeon event
+
+### 2019.02
+- [ ] New character skin
+
+### 2019.03
+- [ ] Magic Water Station and looting / defense systems
+
+### 2019.04
+- [ ] Clan system 
+
+### 2019.05
+- [ ] Clan boss (team fight)
+
+### 2019.06
+- [ ] Clan vs Clan
