@@ -25,6 +25,7 @@
 
 ### 2019.02
 - [ ] 캐릭터 스킨
+- [ ] 안내 시스템 (높은 등급의 아이템 제작 성공 / 좋은 재료 드랍 등 방송)
 
 ### 2019.03
 - [ ] 매직워터 제작소와 약탈 / 방어 시스템
@@ -66,6 +67,7 @@ Below roadmap could be modified / deleted / added during the development.
 
 ### 2019.02
 - [ ] New character skin
+- [ ] Broadcast system (6th item level up success / got a good material)
 
 ### 2019.03
 - [ ] Magic Water Station and looting / defense systems
