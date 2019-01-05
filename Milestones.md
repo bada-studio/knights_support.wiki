@@ -73,7 +73,7 @@ Below roadmap could be modified / deleted / added during the development.
 - [ ] Clan system / Clan boss (team fight)
 
 ### 2019.04
-- [ ] New content: Magic Water Station (Could be changed)
+- [ ] New content (Candidate: Magic Water Station, Could be changed)
 
 ### 2019.05
 - [ ] Magic Water Station looting / defense systems (Simplied CoC) (Could be changed)
