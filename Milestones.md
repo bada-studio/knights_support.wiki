@@ -66,7 +66,7 @@ Below roadmap could be modified / deleted / added during the development.
 - [x] Boss Compensation Items
 
 ### 2019.01
-- [ ] Free EOS account creation
+- [ ] Free EOS account creation (Facebook login)
 - [ ] Weekly boss dungeon event
 - [ ] REX Support
 - [ ] [Make rebirth time as a dynamic value](https://github.com/bada-studio/knights_contract/issues/65)
