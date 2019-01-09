@@ -22,7 +22,7 @@
 ### 2019.01
 - [ ] [게임 내  무료 계정 생성 (Facebook 로그인)](https://github.com/bada-studio/knights_support/issues/32)
 - [ ] 주간 보스 랭킹 이벤트
-- [ ] REX Support
+- [ ] [REX Support] (https://github.com/bada-studio/knights_support/issues/33)
 - [ ] [다이나믹 부활 시간](https://github.com/bada-studio/knights_contract/issues/65)
 - [ ] [다이나믹 Droprate](https://github.com/bada-studio/knights_contract/issues/66)
 
@@ -68,7 +68,7 @@ Below roadmap could be modified / deleted / added during the development.
 ### 2019.01
 - [ ] [Free EOS account creation (Facebook login)](https://github.com/bada-studio/knights_support/issues/32)
 - [ ] Weekly boss dungeon event
-- [ ] REX Support
+- [ ] [REX Support] (https://github.com/bada-studio/knights_support/issues/33)
 - [ ] [Make rebirth time as a dynamic value](https://github.com/bada-studio/knights_contract/issues/65)
 - [ ] [Add global drop rate factor](https://github.com/bada-studio/knights_contract/issues/66)
 
