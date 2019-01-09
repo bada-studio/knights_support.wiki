@@ -20,7 +20,7 @@
 - [x] 보스 보상 장비 추가
 
 ### 2019.01
-- [ ] 게임 내  무료 계정 생성 (소셜 로그인)
+- [ ] 게임 내  무료 계정 생성 (Facebook 로그인)
 - [ ] 주간 보스 랭킹 이벤트
 - [ ] REX Support
 - [ ] [다이나믹 부활 시간](https://github.com/bada-studio/knights_contract/issues/65)
