@@ -22,6 +22,8 @@
 ### 2019.01
 - [ ] 게임 내  무료 계정 생성 (소셜 로그인)
 - [ ] 주간 보스 랭킹 이벤트
+- [ ] [다이나믹 부활 시간](https://github.com/bada-studio/knights_contract/issues/65)
+- [ ] [다이나믹 Droprate](https://github.com/bada-studio/knights_contract/issues/66)
 
 ### 2019.02
 - [ ] 캐릭터 스킨
@@ -65,6 +67,8 @@ Below roadmap could be modified / deleted / added during the development.
 ### 2019.01
 - [ ] Free EOS account creation
 - [ ] Weekly boss dungeon event
+- [ ] [Make rebirth time as a dynamic value](https://github.com/bada-studio/knights_contract/issues/65)
+- [ ] [Add global drop rate factor](https://github.com/bada-studio/knights_contract/issues/66)
 
 ### 2019.02
 - [ ] New character skin
