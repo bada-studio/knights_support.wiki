@@ -17,7 +17,7 @@
   - No, there is no tie. If more than 2 participants record same floor, someone who reach first win. Based on the system no one cannot reach same floor at the same time.
 
 * At the end of EK. Cup, if Knights are still fighting with goblin, how can I get floor record?
-  - If you don't puch rebirth button, you cannot get record number. Therefore, you should decide strategically when you push rebirth button around the end of EK. Cup.
+  - If you don't push rebirth button, you cannot get record number. Therefore, you should decide strategically when you push rebirth button around the end of EK. Cup.
 
 * 'The Great Sword Against Death' can be equipped after I submit?
   - No, you cannot use it after you submit.
