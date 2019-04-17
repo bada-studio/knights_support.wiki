@@ -2,13 +2,13 @@
   - No, those will remain there as they are now. This condition applies to EK. Cup event only. After you have returned to your current battle mode, every materials, items, pets and MW will be existed.
 
 * What do you mean of 10X stronger knights?
-- The attack stat of ERIC, ORIA, SCALLET will be increased by 10X. You can enjoy faster battle, reach higher floors and get higher class materials/items during the event. However, all the materials, items, pets and Dark Magic Water will be destroyed at the end.
+  - The attack stat of ERIC, ORIA, SCALLET will be increased by 10X. You can enjoy faster battle, reach higher floors and get higher class materials/items during the event. However, all the materials, items, pets and Dark Magic Water will be destroyed at the end.
 
-*What is Dark Magic Water(DMW)?
+* What is Dark Magic Water(DMW)?
   - DMW is MW only for EK. Cup event. At the beginning of EK. Cup, 9,000 DMW will be provided to all participants. DMW can be used for Knights level up, synthesize items, pet gatcha etc. At the end of the EK. Cup DMW will get destroyed with all materials, items and pets.
 
 * Should I fight with goblin without items and pets?
-- No. Although you start without any materials, items and pets you'll be able to collect these by performing rebirth including DMW. Pets can be purchased with DMW by clicking on Pet Gacha
+  - No. Although you start without any materials, items and pets you'll be able to collect these by performing rebirth including DMW. Pets can be purchased with DMW by clicking on Pet Gacha
 
 * What is the definition of floor record? How do you decide the ranking of participants?
   - When you push the rebirth button, the number of floor will be recorded on the EOS blockchain. All the participants who compete against each other with the highest number of floor will get recorded during the EK. Cup. Please remember, if you forget to click on the rebirth button this record will not get updated.
