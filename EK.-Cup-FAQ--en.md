@@ -18,7 +18,7 @@ If you don't push rebirth button, you cannot get your floor number recorded. The
 ### Is there a tie on the ranking?
 No, there is no tie. If more than 2 participants record the same number of floor then someone who has reached it first will win. Based on our system, players cannot reach the same number of floor simultaneously.
 
-### 'The Great Sword Against Death' can be equipped after I submit?
+### 'The Great item Against Death' can be equipped after I submit?
 No, you cannot use it after you submit.
 
 ### Global drop rate is applied on EK. Cap as well?
