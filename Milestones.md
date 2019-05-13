@@ -20,16 +20,16 @@
 - [x] 보스 보상 장비 추가
 
 ### 2019.01
-- [ ] [게임 내  무료 계정 생성 (Facebook 로그인)](https://github.com/bada-studio/knights_support/issues/32)
-- [ ] 주간 보스 랭킹 이벤트
-- [ ] [REX Support](https://github.com/bada-studio/knights_support/issues/33)
-- [ ] [가변 부활 시간](https://github.com/bada-studio/knights_contract/issues/65)
-- [ ] [자동 조정되는 Drop Rate](https://github.com/bada-studio/knights_contract/issues/66)
+- [X] [게임 내  무료 계정 생성 (Facebook 로그인)](https://github.com/bada-studio/knights_support/issues/32)
+- [X] 주간 보스 랭킹 이벤트
+- [X] [REX Support](https://github.com/bada-studio/knights_support/issues/33)
+- [X] [가변 부활 시간](https://github.com/bada-studio/knights_contract/issues/65)
+- [X] [자동 조정되는 Drop Rate](https://github.com/bada-studio/knights_contract/issues/66)
 
 ### 2019.02
-- [ ] 캐릭터 스킨
-- [ ] 안내 시스템 (높은 등급의 아이템 제작 성공 / 좋은 재료 드랍 등 방송)
-- [ ] [재료 용광로](https://github.com/bada-studio/knights_support/issues/19)
+- [X] 캐릭터 스킨
+- [X] 안내 시스템 (높은 등급의 아이템 제작 성공 / 좋은 재료 드랍 등 방송)
+- [X] [재료 용광로](https://github.com/bada-studio/knights_support/issues/19)
 
 ### 2019.03
 - [ ] 클랜 시스템 / 클랜 보스 팀전 
