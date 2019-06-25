@@ -6,7 +6,7 @@
 2019 2Q
 * [X] EK. CUP teaser; real-time competition, crafting death item and reaching high
 * [X] EK. CUP mode expansion; open material/item market, compete without DMW etc.
-* [X] Easy sing up; Wombat wallet supported
+* [X] Easy sing up; Linked to Wombat wallet
 
 2019 3Q
 * [ ] EOS village teaser; flatten the land to build 'EOS village'
