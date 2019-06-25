@@ -6,7 +6,7 @@
 2019 2Q
 * [X] EK. CUP 티져; 실시간 경쟁 모드, 죽음의 아이템 제작 및 높이 올라가기 경쟁
 * [X] EK. CUP 모드 확장; 재료/아이템 마켓 모드, DMW 비구매 모드 등
-* [X] Easy 회원가입 시스템 도입; Wombat wallet 지원
+* [X] Easy 회원가입 시스템 도입; Wombat 링크(www.getwombat.io)
 
 2019 3Q
 * [ ] EOS 빌리지 티져; 'EOS 빌리지' 건설을 위한 기초 공사
