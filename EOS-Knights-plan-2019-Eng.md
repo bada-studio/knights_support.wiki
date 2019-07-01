@@ -9,7 +9,7 @@
 * [X] Easy sing up; Linked to Wombat wallet
 
 2019 3Q
-* [ ] EOS village teaser; flatten the land to build 'EOS village'
+* [X] EOS village teaser; flatten the land to build 'EOS village'
 * [ ] EOS village; build towers, houses, magic water well etc. out of materials and items
 
 2019 4Q
