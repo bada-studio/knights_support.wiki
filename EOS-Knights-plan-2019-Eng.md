@@ -10,7 +10,7 @@
 
 2019 3Q
 * [X] EOS village teaser; flatten the land to build 'EOS village'
-* [ ] EOS village; build towers, houses, magic water well etc. out of materials and items
+* [X] EOS village; build towers, houses, magic water well etc. out of materials and items
 
 2019 4Q
 * [ ] Clan system; clan chat room, item exchange within clan etc.
